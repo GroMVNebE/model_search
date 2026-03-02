@@ -3,7 +3,7 @@
 ![header](https://raw.githubusercontent.com/google/model_search/master/model_search/images/model_search_logo.png)
 
 (!) Тут какие-то изменения... были
-(!!) Тут ещё изменения
+(!!) Тут ещё изменения... были
 (!!!) Последнее изменение
 
 Model search (MS) is a framework that implements AutoML algorithms for model architecture search at scale. It
