@@ -4,6 +4,7 @@
 
 (!) Тут какие-то изменения
 (!!) Тут ещё изменения
+(!!!) Последнее изменение
 
 Model search (MS) is a framework that implements AutoML algorithms for model architecture search at scale. It
 aims to help researchers speed up their exploration process for finding the right
